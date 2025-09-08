@@ -1,0 +1,13 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {"name": "Kigali City", "stunting": 18},
+      "geometry": {
+        "type": "Point",
+        "coordinates": [30.06, -1.95]
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GPT-Hub Rwanda - Ending Hidden Hunger</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://unpkg.com/leaflet@1.9.3/dist/leaflet.js"></script>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.3/dist/leaflet.css" />
+</head>
+<body>
+  <header>
+    <h1 id="site-title">GPT-Hub Rwanda</h1>
+    <button id="lang-toggle">Kinyarwanda</button>
+  </header>
+
+  <main>
+    <section id="map-section">
+      <h2 data-en="Geospatial Hunger Map" data-rw="Ikarita y'Ubukene bw'Imirire">Geospatial Hunger Map</h2>
+      <div id="map"></div>
+    </section>
+
+    <section id="marketplace">
+      <h2 data-en="Marketplace" data-rw="Isoko">Marketplace</h2>
+      <form id="listing-form">
+        <label for="product" data-en="Product" data-rw="Ibicuruzwa">Product</label>
+        <input type="text" id="product" name="product" required>
+        
+        <label for="quantity" data-en="Quantity" data-rw="Umubare">Quantity</label>
+        <input type="number" id="quantity" name="quantity" required>
+        
+        <label for="phone" data-en="Phone Number" data-rw="Numero ya telefone">Phone Number</label>
+        <input type="tel" id="phone" name="phone" required>
+
+        <button type="submit" data-en="Submit Listing" data-rw="Ohereza">Submit Listing</button>
+      </form>
+      <div id="listings"></div>
+    </section>
+
+    <section id="weather">
+      <h2 data-en="Weather Forecast" data-rw="Iteganyagihe">Weather Forecast</h2>
+      <p id="weather-info">Loading weather...</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 GPT-Hub Rwanda</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
